@@ -86,7 +86,7 @@ The backend reads `.env` or process environment variables. Git ignores `.env` an
 
 ## Deploy on Vercel
 
-Use the repository root as the Vercel project root and set the backend environment variables in Vercel. The root `requirements.txt` points Vercel to the backend Python dependencies. Vercel Services sends `/api` and `/api/*` to `api/index.py` with their original paths. The Vite service serves built assets directly and falls back to `index.html` on client-side routes. [Vercel Services routing](https://vercel.com/docs/services/routing)
+Use the repository root as the Vercel project root and set the backend environment variables in Vercel. The root `requirements.txt` lists the backend Python dependencies directly for Vercel. Keep it in sync with `backend/requirements.txt`. Vercel Services sends `/api` and `/api/*` to `api/index.py` with their original paths. The Vite service serves built assets directly and falls back to `index.html` on client-side routes. [Vercel Services routing](https://vercel.com/docs/services/routing)
 
 ## Serve the frontend build
 
